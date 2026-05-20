@@ -5,8 +5,11 @@
       "n": "jl1t54Nk8Cgl7Py8u4gWl1-LReUyFUwUNBl9UlqokrrDZyAseZAIliLylpONf0M1dqsJbRC9M6AEPMdul_5Jqqt8JtVy7DVfeEo6neEIfUGWMXX7ZGn3c3R86vxL9qRmLNKenAoSRqoUOJdQhw4dPxb9uL1PcdmvtY_M8fNi4OkogTF1TAUmYVBVCC6Ncd7pFGhmS3tykkj95kRN-SpS14yG51-hSP4PV_aQuItHUFFxvsTiIimGwOtlKowA8ki1w8djLjRCkYSEYgMA16aiakpYhE92ezFSPFwOZyFglMyaLRA5Ebb9kSIKOJHQ0i8t3iLtxnlptLMCQx1Q25Ngaw",
       "e": "AQAB",
       "use": "sig",
+      "alg": "RS384",
       "kid": "ecw-rs384-key",
-      "alg": "RS384"
+      "key_ops": [
+        "verify"
+      ]
     }
   ]
 }
